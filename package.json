@@ -1,0 +1,20 @@
+{
+  "name": "evreni-kodlayan-zihinler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Matematik ve Fiziğin Mimarları — 3D scroll-driven interactive editorial experience",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "lenis": "^1.1.20",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

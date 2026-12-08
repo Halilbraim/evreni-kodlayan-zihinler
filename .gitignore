@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.env
+.env.local
