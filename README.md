@@ -2,7 +2,7 @@
 
 > **Minds That Coded the Universe** — Pisagor'dan Feynman'a, matematik ve fiziğin evrensel dilini kuran **20 büyük bilim insanı** ile üç boyutlu renkli büstler, etkileşimli kozmik sahne ve özgün dillerinde seslendirmeler eşliğinde sinematik bir web sergisi.
 
-🌐 **Canlı Demo / Live Site:** `https://<kullanici-adi>.github.io/evreni-kodlayan-zihinler/`
+🌐 **Canlı Demo / Live Site:** https://halilbraim.github.io/evreni-kodlayan-zihinler/
 
 ---
 
