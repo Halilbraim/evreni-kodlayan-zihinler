@@ -1,7 +1,7 @@
 """Fix distinctness of ancient & golden-age scholar portraits: euclid, archimedes, haytham.
 
 Replaces ONLY the 9 files for `euclid`, `archimedes`, and `haytham` in
-`C:/Projeler/evreni-kodlayan-zihinler/public/portraits/`:
+`public/portraits/`:
   - `<id>.png`        : 1024x1280 ultra-sharp full-color RGBA bust (borderA=0, feathered + arched bottom fade)
   - `<id>_depth.png`  : 768x960 8-bit grayscale volumetric depth map (68% EDT volume + 32% luminance relief)
   - `<id>_normal.png` : 768x960 RGB OpenGL/Three.js tangent-space Sobel normal map
@@ -25,8 +25,8 @@ import onnxruntime as ort
 from PIL import Image, ImageDraw
 from scipy import ndimage
 
-OUT_DIR = Path(r"C:\Projeler\evreni-kodlayan-zihinler\public\portraits")
-U2NET_PATH = Path(r"C:\Users\VICTUS\.rembg\models\u2net\u2net.onnx")
+OUT_DIR = Path(__file__).resolve().parents[1] / "public" / "portraits"
+U2NET_PATH = Path.home() / ".rembg" / "models" / "u2net" / "u2net.onnx"
 
 RGBA_SIZE = (1024, 1280)
 MAP_SIZE = (768, 960)

@@ -1,6 +1,6 @@
 """V3 Ultra-Sharp 1024x1280 Polychrome Lifelike Museum 3D Bust Pipeline (Scientists 11-20).
 
-Produces 30 high-resolution WebGL-ready files in `C:/Projeler/evreni-kodlayan-zihinler/public/portraits/`:
+Produces 30 high-resolution WebGL-ready files in `public/portraits/`:
   - `<id>.png`        : 1024x1280 richly colorized ultra-sharp RGBA bust (borderA=0, feathered + bottom fade)
   - `<id>_depth.png`  : 768x960 8-bit grayscale volumetric depth map (68% EDT volume + 32% lum relief)
   - `<id>_normal.png` : 768x960 RGB tangent-space normal map from crisp Sobel gradients
@@ -8,6 +8,7 @@ Produces 30 high-resolution WebGL-ready files in `C:/Projeler/evreni-kodlayan-zi
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 import cv2
@@ -16,10 +17,10 @@ import onnxruntime as ort
 from PIL import Image
 from scipy import ndimage
 
-AI_DIR = Path(r"C:\Users\VICTUS\.gemini\antigravity\brain\1caefd1a-fe03-44b7-8ec0-1d0108deb205")
-WIKI_V3_DIR = Path(r"C:\Users\VICTUS\.gemini\antigravity\brain\b741f986-e5cd-419a-b52b-8237a031b355\scratch\wiki_v3")
-OUT_DIR = Path(r"C:\Projeler\evreni-kodlayan-zihinler\public\portraits")
-U2NET_PATH = Path(r"C:\Users\VICTUS\.rembg\models\u2net\u2net.onnx")
+AI_DIR = Path(os.environ.get("EVRENI_AI_DIR", "kaynak/ai_dir"))
+WIKI_V3_DIR = Path(os.environ.get("EVRENI_WIKI_V3_DIR", "kaynak/wiki_v3_dir"))
+OUT_DIR = Path(__file__).resolve().parents[1] / "public" / "portraits"
+U2NET_PATH = Path.home() / ".rembg" / "models" / "u2net" / "u2net.onnx"
 
 RGBA_SIZE = (1024, 1280)
 MAP_SIZE = (768, 960)

@@ -39,3 +39,19 @@ npm run preview
 - **Three.js** (WebGL 3B büstler, normal/derinlik haritaları ve kozmik sahne)
 - **GSAP & Lenis** (akıcı kaydırma ve koreografili geçişler)
 - **GitHub Actions + GitHub Pages** (`.github/workflows/deploy.yml` ile `main` dalına her push'ta otomatik yayın)
+
+---
+
+## Portre Kaynakları (Image Sources)
+
+- **Öklid:** Justus van Gent, 1474 ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Euklid.jpg))
+- **Arşimet:** Giuseppe Nogari'ye atfedilir ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giuseppe_Nogari_%28attrib.%29_-_Archimedes.jpg))
+- **İbnü'l-Heysem:** tarihî portre ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ibn_Al-Haytham_portrait.jpg))
+- **Gauss, Maxwell, Curie, Feynman:** Wikimedia Commons'taki portrelerden işlendi
+- **Laplace, Faraday, Tesla, Einstein, Ramanujan, Turing:** yapay zekâ ile üretilmiş büst görselleri
+
+Bütün portreler renklendirilip derinlik ve normal haritalarıyla işlendi. Seslendirmeler sentetiktir; bilim insanlarının gerçek ses kayıtları değildir.
+
+## Lisans
+
+Kod [MIT](LICENSE) lisanslıdır. Portrelerin hakları kendi kaynaklarına tabidir.

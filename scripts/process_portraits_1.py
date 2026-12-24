@@ -990,7 +990,7 @@ def main() -> int:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=Path(r"C:\Projeler\evreni-kodlayan-zihinler\public\portraits"),
+        default=Path(__file__).resolve().parents[1] / "public" / "portraits",
         help="Output directory for processed maps",
     )
     parser.add_argument("--feather", type=float, default=9.0, help="Silhouette feather radius in px")
